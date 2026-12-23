@@ -1,4 +1,4 @@
-# Hi, I'm Farelouzy!
+# Hi, I'm Farelouzy 😶‍🌫️
 
 **Full Stack Web Developer · Ethical Hacking Enthusiast · Creator of Nebula4Deep**
 
@@ -50,6 +50,11 @@ Nebula4Deep is my own platform, a home for my ideas, projects, and experiments i
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+
+### Code Editors
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white)
+![Acode](https://img.shields.io/badge/Acode-3A3F58?style=for-the-badge&logo=android&logoColor=white)
 
 ## 🎯 Focus
 
