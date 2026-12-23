@@ -1,4 +1,4 @@
-# Hi, I'm Farelouzy 👋
+# Hi, I'm Farelouzy!
 
 **Full Stack Web Developer · Ethical Hacking Enthusiast · Creator of Nebula4Deep**
 
